@@ -1,0 +1,29 @@
+name: Build APK
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Giai nen ma nguon
+        run: unzip -q "$(ls *.zip | head -n 1)" -d src
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: Build
+        run: gradle -p src/TienIchViet assembleDebug --no-daemon --stacktrace
+      - name: Doi ten APK
+        run: cp src/TienIchViet/app/build/outputs/apk/debug/app-debug.apk TienIchViet.apk
+      - name: Dang len Releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "build-${{ github.run_number }}" TienIchViet.apk --title "Ban ${{ github.run_number }}" --notes "Tai TienIchViet.apk de cai dat"
