@@ -1,0 +1,18 @@
+# NỘI DUNG MỤC "NGUỒN DỮ LIỆU" TRONG CÀI ĐẶT
+# Mỗi dòng là một đoạn, viết dạng:  Tên mục: nội dung
+# Muốn bỏ mục nào thì xóa cả dòng đó. Dòng bắt đầu bằng dấu # không hiện trong app.
+
+Thời tiết: Dữ liệu dự báo của MET Norway (Viện Khí tượng Na Uy) giấy phép CC BY 4.0. Tọa độ làm tròn khoảng 1 km
+Xăng dầu: giá Petrolimex qua pen.vn có dự phòng VietFuelAPI
+Mã số thuế: dữ liệu tham khảo từ VietQR.io - địa chỉ có thể chưa cập nhật
+Biển số: mã địa phương theo Thông tư 51/2025/TT-BCA; màu và ký hiệu theo cổng Bộ Công an (quy định từ 01/01/2025)
+Đầu mã số thuế: mã của doanh nghiệp xếp theo 63 tỉnh, thành trước sáp nhập. Không áp dụng cho mã số thuế cá nhân dùng số căn cước
+Địa chỉ: dữ liệu mở atlas34 (vietnamadminunits), đối chiếu với vietnam-address-database - không phải dữ liệu chính thức
+Số khẩn cấp: Công an xã, phường theo Báo Đồng Tháp 09/07/2025
+Tỷ giá: theo Ngân hàng Vietcombank có dự phòng open.er-api.com
+Giá vàng: pen.vn và SJC chỉ để tham khảo
+Kết quả xổ số: đọc từ xskt.com.vn có thể sai sót, hãy đối chiếu với công ty xổ số hoặc đại lý gần nhất
+Giải trí: tìm kiếm trên Google Maps
+Phạt nguội, An sinh: chỉ mở trang tra cứu của cơ quan tương ứng hoặc tìm ứng dụng trên CH Play
+Âm lịch: thuật toán Hồ Ngọc Đức
+Phông chữ: Be Vietnam Pro, giấy phép SIL OFL 1.1
